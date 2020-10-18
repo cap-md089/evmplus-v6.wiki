@@ -1,9 +1,10 @@
 # Software Design Document
-## CAPUnit.com Version 6.0.0
+## Event Manager Plus Version 6.17.0
 
 Revision History<br/>    
 > 08 Aug 2020 - Initial Document Structure<br/>
 > 08 Aug 2020 - Updated Introduction
+> 18 Oct 2020 - Included additional content
 
 Table Of Contents
 1. Introduction
