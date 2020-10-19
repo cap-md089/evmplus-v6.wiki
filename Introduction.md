@@ -27,5 +27,5 @@ This software is the sixth iteration of a system by where eServices data are int
 * [CAP National Headquarters Member Site](https://www.capnhq.gov)
 * [CAP Public Site](https://www.gocivilairpatrol.com)
 ## Overview
-Event Manager+ (EvMPlus) is a full featured website with tiered permissions, integration with the Civil Air Patrol National Headquarters membership and qualification database, integration with Google calendar, cross unit integration, and 
+Event Manager+ (EvMPlus) is a full featured website with tiered permissions, integration with the Civil Air Patrol National Headquarters membership and qualification database, integration with Google calendar, cross unit integration, and easy, one-click signup for events.
 
