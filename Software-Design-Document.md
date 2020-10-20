@@ -15,7 +15,7 @@ Table Of Contents
     1. Overview
 1. [Glossary](https://github.com/cap-md089/evmplus-v6/wiki/Glossary)
     1. Glossary
-1. Use Cases
+1. [Use Cases](https://github.com/cap-md089/evmplus-v6/wiki/Use-Cases)
     1. Actors
         1. Public
         1. Member
