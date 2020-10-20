@@ -13,7 +13,7 @@ Table Of Contents
     1. Definitions, Acronyms, and Abbreviations
     1. References
     1. Overview
-1. Glossary
+1. [Glossary](https://github.com/cap-md089/evmplus-v6/wiki/Glossary)
     1. Glossary
 1. Use Cases
     1. Actors
