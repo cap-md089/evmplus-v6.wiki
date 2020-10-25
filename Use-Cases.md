@@ -23,7 +23,10 @@
           1. The system acts on the data store either as a result of some user-directed action or as a result of an automated, pre-defined sequence of commands.
           1. The system is configured to periodically pull data from eServices in the form of CAPWATCH files and upload those data to the EvMPlus database.
 1. List of Use Cases
-     1. View event information (public, members)
+     1. View public calendar (public)
+     1. View member content calendar (member)
+     1. View public event information (public)
+     1. View event member content information (members)
      1. Sign up for event (members)
      1. Modify sign up information (members)
      1. Download form as indicated in event information (members)
@@ -56,32 +59,406 @@
 1. Use Cases
 * Use Cases will be described using the following methodology:
 ![Description of Use Cases](https://drive.google.com/file/d/1zlGjyEWIQ7K8TC3dK1eGrCKOUYH-1eHS/view?usp=sharing)
-     1. View event information (public, members)
-          1. 
+     1. View public calendar (public)
+          1. Name: View public calendar
+          1. ID: UC1
+          1. Description: View event names and placement on a monthly calendar on the site or on Google calendar
+          1. Actors: Public, Members
+          1. Organizational benefits: 
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
+     1. View member content calendar (member)
+          1. Name: View event information
+          1. ID: UC1
+          1. Description: View details of event including who, what, when, where, how, and why
+          1. Actors: 
+          1. Organizational benefits: 
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
+     1. View public event information (public)
+          1. Name: View event information
+          1. ID: UC1
+          1. Description: View details of event including who, what, when, where, how, and why
+          1. Actors: 
+          1. Organizational benefits: 
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
+     1. View event member content information (members)
+          1. Name: View event information
+          1. ID: UC1
+          1. Description: View details of event including who, what, when, where, how, and why
+          1. Actors: 
+          1. Organizational benefits: 
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
      1. Sign up for event (members)
+          1. Name:
+          1. ID: 
+          1. Description:
+          1. Actors:
+          1. Organizational benefits:
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
      1. Modify sign up information (members)
+          1. Name:
+          1. ID: 
+          1. Description:
+          1. Actors:
+          1. Organizational benefits:
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
      1. Download form as indicated in event information (members)
+          1. Name:
+          1. ID: 
+          1. Description:
+          1. Actors:
+          1. Organizational benefits:
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
      1. Add event (manager)
+          1. Name:
+          1. ID: 
+          1. Description:
+          1. Actors:
+          1. Organizational benefits:
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
      1. Modify event information (POC)
+          1. Name:
+          1. ID: 
+          1. Description:
+          1. Actors:
+          1. Organizational benefits:
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
      1. Copy event (manager)
+          1. Name:
+          1. ID: 
+          1. Description:
+          1. Actors:
+          1. Organizational benefits:
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
      1. Move event (POC)
+          1. Name:
+          1. ID: 
+          1. Description:
+          1. Actors:
+          1. Organizational benefits:
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
      1. Delete event (manager)
+          1. Name:
+          1. ID: 
+          1. Description:
+          1. Actors:
+          1. Organizational benefits:
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
      1. Add attendance records (POC)
+          1. Name:
+          1. ID: 
+          1. Description:
+          1. Actors:
+          1. Organizational benefits:
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
      1. Scan add attendance records (POC)
+          1. Name:
+          1. ID: 
+          1. Description:
+          1. Actors:
+          1. Organizational benefits:
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
      1. Display attendance email list (POC)
+          1. Name:
+          1. ID: 
+          1. Description:
+          1. Actors:
+          1. Organizational benefits:
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
      1. Display attendance CAPID list (POC)
+          1. Name:
+          1. ID: 
+          1. Description:
+          1. Actors:
+          1. Organizational benefits:
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
      1. Download attendance spreadsheet (POC)
+          1. Name:
+          1. ID: 
+          1. Description:
+          1. Actors:
+          1. Organizational benefits:
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
      1. Modify attendance records/information (POC)
+          1. Name:
+          1. ID: 
+          1. Description:
+          1. Actors:
+          1. Organizational benefits:
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
      1. View Notifications (members)
+          1. Name:
+          1. ID: 
+          1. Description:
+          1. Actors:
+          1. Organizational benefits:
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
      1. View event list (members)
+          1. Name:
+          1. ID: 
+          1. Description:
+          1. Actors:
+          1. Organizational benefits:
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
      1. View attendance (members, manager)
+          1. Name:
+          1. ID: 
+          1. Description:
+          1. Actors:
+          1. Organizational benefits:
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
      1. Configure Multi-Factor Authentication (members)
+          1. Name:
+          1. ID: 
+          1. Description:
+          1. Actors:
+          1. Organizational benefits:
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
      1. Manage temporary duty positions (manager)
+          1. Name:
+          1. ID: 
+          1. Description:
+          1. Actors:
+          1. Organizational benefits:
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
      1. View/modify site configuration (administrator)
+          1. Name:
+          1. ID: 
+          1. Description:
+          1. Actors:
+          1. Organizational benefits:
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
      1. Manage permissions (administrator)
+          1. Name:
+          1. ID: 
+          1. Description:
+          1. Actors:
+          1. Organizational benefits:
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
      1. Select email addresses (members)
+          1. Name:
+          1. ID: 
+          1. Description:
+          1. Actors:
+          1. Organizational benefits:
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
      1. Manage teams (manager)
+          1. Name:
+          1. ID: 
+          1. Description:
+          1. Actors:
+          1. Organizational benefits:
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
      1. Indicate absence (members)
+          1. Name:
+          1. ID: 
+          1. Description:
+          1. Actors:
+          1. Organizational benefits:
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
      1. View flight contact information (cadet staff)
+          1. Name:
+          1. ID: 
+          1. Description:
+          1. Actors:
+          1. Organizational benefits:
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
      1. Create prospective member (manager)
+          1. Name:
+          1. ID: 
+          1. Description:
+          1. Actors:
+          1. Organizational benefits:
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
      1. Manage prospective member accounts (manager)
+          1. Name:
+          1. ID: 
+          1. Description:
+          1. Actors:
+          1. Organizational benefits:
+          1. Frequency of use: 
+          1. Triggers: 
+          1. Preconditions: 
+          1. Postconditions: 
+          1. Main Course: 
+          1. Alternate Courses: 
+          1. Exceptions: 
