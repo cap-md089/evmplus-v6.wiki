@@ -80,9 +80,9 @@
                1. User may deselect calendars that are not of interest
           1. Exceptions: 
      1. View member content calendar (member)
-          1. Name: View event information
-          1. ID: UC1
-          1. Description: View details of event including who, what, when, where, how, and why
+          1. Name: 
+          1. ID: UC2
+          1. Description: 
           1. Actors: 
           1. Organizational benefits: 
           1. Frequency of use: 
@@ -93,9 +93,9 @@
           1. Alternate Courses: 
           1. Exceptions: 
      1. View public event information (public)
-          1. Name: View event information
-          1. ID: UC1
-          1. Description: View details of event including who, what, when, where, how, and why
+          1. Name: 
+          1. ID: UC3
+          1. Description: 
           1. Actors: 
           1. Organizational benefits: 
           1. Frequency of use: 
@@ -106,9 +106,9 @@
           1. Alternate Courses: 
           1. Exceptions: 
      1. View event member content information (members)
-          1. Name: View event information
-          1. ID: UC1
-          1. Description: View details of event including who, what, when, where, how, and why
+          1. Name: 
+          1. ID: UC4
+          1. Description: 
           1. Actors: 
           1. Organizational benefits: 
           1. Frequency of use: 
@@ -120,7 +120,7 @@
           1. Exceptions: 
      1. Sign up for event (members)
           1. Name:
-          1. ID: 
+          1. ID: UC5
           1. Description:
           1. Actors:
           1. Organizational benefits:
@@ -133,7 +133,7 @@
           1. Exceptions: 
      1. Modify sign up information (members)
           1. Name:
-          1. ID: 
+          1. ID: UC6
           1. Description:
           1. Actors:
           1. Organizational benefits:
@@ -146,7 +146,7 @@
           1. Exceptions: 
      1. Download form as indicated in event information (members)
           1. Name:
-          1. ID: 
+          1. ID: UC7
           1. Description:
           1. Actors:
           1. Organizational benefits:
@@ -159,7 +159,7 @@
           1. Exceptions: 
      1. Add event (manager)
           1. Name:
-          1. ID: 
+          1. ID: UC8
           1. Description:
           1. Actors:
           1. Organizational benefits:
@@ -172,7 +172,7 @@
           1. Exceptions: 
      1. Modify event information (POC)
           1. Name:
-          1. ID: 
+          1. ID: UC9
           1. Description:
           1. Actors:
           1. Organizational benefits:
@@ -185,7 +185,7 @@
           1. Exceptions: 
      1. Copy event (manager)
           1. Name:
-          1. ID: 
+          1. ID: UC10
           1. Description:
           1. Actors:
           1. Organizational benefits:
@@ -198,7 +198,7 @@
           1. Exceptions: 
      1. Move event (POC)
           1. Name:
-          1. ID: 
+          1. ID: UC11
           1. Description:
           1. Actors:
           1. Organizational benefits:
@@ -211,7 +211,7 @@
           1. Exceptions: 
      1. Delete event (manager)
           1. Name:
-          1. ID: 
+          1. ID: UC12
           1. Description:
           1. Actors:
           1. Organizational benefits:
@@ -224,7 +224,7 @@
           1. Exceptions: 
      1. Add attendance records (POC)
           1. Name:
-          1. ID: 
+          1. ID: UC13
           1. Description:
           1. Actors:
           1. Organizational benefits:
@@ -237,7 +237,7 @@
           1. Exceptions: 
      1. Scan add attendance records (POC)
           1. Name:
-          1. ID: 
+          1. ID: UC14
           1. Description:
           1. Actors:
           1. Organizational benefits:
@@ -250,7 +250,7 @@
           1. Exceptions: 
      1. Display attendance email list (POC)
           1. Name:
-          1. ID: 
+          1. ID: UC15
           1. Description:
           1. Actors:
           1. Organizational benefits:
@@ -263,7 +263,7 @@
           1. Exceptions: 
      1. Display attendance CAPID list (POC)
           1. Name:
-          1. ID: 
+          1. ID: UC16
           1. Description:
           1. Actors:
           1. Organizational benefits:
@@ -276,7 +276,7 @@
           1. Exceptions: 
      1. Download attendance spreadsheet (POC)
           1. Name:
-          1. ID: 
+          1. ID: UC17
           1. Description:
           1. Actors:
           1. Organizational benefits:
@@ -289,7 +289,7 @@
           1. Exceptions: 
      1. Modify attendance records/information (POC)
           1. Name:
-          1. ID: 
+          1. ID: UC18
           1. Description:
           1. Actors:
           1. Organizational benefits:
@@ -302,7 +302,7 @@
           1. Exceptions: 
      1. View Notifications (members)
           1. Name:
-          1. ID: 
+          1. ID: UC19
           1. Description:
           1. Actors:
           1. Organizational benefits:
@@ -315,7 +315,7 @@
           1. Exceptions: 
      1. View event list (members)
           1. Name:
-          1. ID: 
+          1. ID: UC20
           1. Description:
           1. Actors:
           1. Organizational benefits:
@@ -328,7 +328,7 @@
           1. Exceptions: 
      1. View attendance (members, manager)
           1. Name:
-          1. ID: 
+          1. ID: UC21
           1. Description:
           1. Actors:
           1. Organizational benefits:
@@ -341,7 +341,7 @@
           1. Exceptions: 
      1. Configure Multi-Factor Authentication (members)
           1. Name:
-          1. ID: 
+          1. ID: UC22
           1. Description:
           1. Actors:
           1. Organizational benefits:
@@ -354,7 +354,7 @@
           1. Exceptions: 
      1. Manage temporary duty positions (manager)
           1. Name:
-          1. ID: 
+          1. ID: UC23
           1. Description:
           1. Actors:
           1. Organizational benefits:
@@ -367,7 +367,7 @@
           1. Exceptions: 
      1. View/modify site configuration (administrator)
           1. Name:
-          1. ID: 
+          1. ID: UC24
           1. Description:
           1. Actors:
           1. Organizational benefits:
@@ -380,7 +380,7 @@
           1. Exceptions: 
      1. Manage permissions (administrator)
           1. Name:
-          1. ID: 
+          1. ID: UC25
           1. Description:
           1. Actors:
           1. Organizational benefits:
@@ -393,7 +393,7 @@
           1. Exceptions: 
      1. Select email addresses (members)
           1. Name:
-          1. ID: 
+          1. ID: UC26
           1. Description:
           1. Actors:
           1. Organizational benefits:
@@ -406,7 +406,7 @@
           1. Exceptions: 
      1. Manage teams (manager)
           1. Name:
-          1. ID: 
+          1. ID: UC27
           1. Description:
           1. Actors:
           1. Organizational benefits:
@@ -419,7 +419,7 @@
           1. Exceptions: 
      1. Indicate absence (members)
           1. Name:
-          1. ID: 
+          1. ID: UC28
           1. Description:
           1. Actors:
           1. Organizational benefits:
@@ -432,7 +432,7 @@
           1. Exceptions: 
      1. View flight contact information (cadet staff)
           1. Name:
-          1. ID: 
+          1. ID: UC29
           1. Description:
           1. Actors:
           1. Organizational benefits:
@@ -445,7 +445,7 @@
           1. Exceptions: 
      1. Create prospective member (manager)
           1. Name:
-          1. ID: 
+          1. ID: UC30
           1. Description:
           1. Actors:
           1. Organizational benefits:
@@ -458,7 +458,7 @@
           1. Exceptions: 
      1. Manage prospective member accounts (manager)
           1. Name:
-          1. ID: 
+          1. ID: UC31
           1. Description:
           1. Actors:
           1. Organizational benefits:
