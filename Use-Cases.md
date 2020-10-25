@@ -62,15 +62,22 @@
      1. View public calendar (public)
           1. Name: View public calendar
           1. ID: UC1
-          1. Description: View event names and placement on a monthly calendar on the site or on Google calendar
+          1. Description: View event names and placement on a monthly calendar on the EvMPlus site or on Google calendar
           1. Actors: Public, Members
-          1. Organizational benefits: 
-          1. Frequency of use: 
-          1. Triggers: 
-          1. Preconditions: 
-          1. Postconditions: 
+          1. Organizational benefits: Coordination and communication of intended event activities to the public at large and also easy access to members without having to provide authentication information.
+          1. Frequency of use: Very frequent (between bimonthly and daily)
+          1. Triggers: User browses to unit EvMPlus.org page or visits unit Google calendar.
+          1. Preconditions: Units must request and establish an EvMPlus account in order to publish events.
+          1. Postconditions: Calendar is displayed.
           1. Main Course: 
+               1. User opens browser and browses to unit EvMPlus site (ex: https://stmarys.evmplus.org)
+               1. User clicks on 'Calendar' tab
+               1. Calendar is displayed
           1. Alternate Courses: 
+               1. User opens browser and browses to Maryland Wing web page (https://mdwg.cap.gov)
+               1. User clicks on 'Calendars' tab
+               1. Calendars are displayed
+               1. User may deselect calendars that are not of interest
           1. Exceptions: 
      1. View member content calendar (member)
           1. Name: View event information
