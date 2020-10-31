@@ -55,10 +55,13 @@
      1. Create prospective member (manager)
      1. Manage prospective member accounts (manager)
 1. Use Case Diagrams
-![Use Case Diagrams](https://drive.google.com/file/d/1fxcwddSQSg4C45-19t3wArKHES-9RdZv/view?usp=sharing)
-1. Use Cases
+
+![Use Case Diagrams](https://drive.google.com/file/d/1fxcwddSQSg4C45-19t3wArKHES-9RdZv)
 * Use Cases will be described using the following methodology:
-![Description of Use Cases](https://drive.google.com/file/d/1zlGjyEWIQ7K8TC3dK1eGrCKOUYH-1eHS/view?usp=sharing)
+
+![Description of Use Cases](https://drive.google.com/file/d/1zlGjyEWIQ7K8TC3dK1eGrCKOUYH-1eHS)
+
+4. Use Cases
      1. View public calendar (public)
           1. Name: View public calendar
           1. ID: UC1
