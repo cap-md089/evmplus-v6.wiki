@@ -1,5 +1,5 @@
 * [Home](https://github.com/cap-md089/evmplus-v6/wiki/Home)
     * [Public](https://github.com/cap-md089/evmplus-v6/wiki/User-Guide:-Public)
     * [Members](https://github.com/cap-md089/evmplus-v6/wiki/User-Guide:-Members)
-    * [Managers/POCs](https://github.com/cap-md089/evmplus-v6/wiki/User-Guide:-Manager-POC)
+    * [Managers/POCs](https://github.com/cap-md089/evmplus-v6/wiki/User-Guide:-Managers-POCs)
     * [Administrators](https://github.com/cap-md089/evmplus-v6/wiki/User-Guide:-Administrators)
