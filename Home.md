@@ -5,4 +5,6 @@
 #### [Manager](https://github.com/cap-md089/evmplus-v6/wiki/User-Guide:-Manager) - available to managers and event points of contact
 #### [Cadet Staff](https://github.com/cap-md089/evmplus-v6/wiki/User-Guide:-Cadet-Staff) - available to cadets appointed to a staff role
 #### [Administrator](https://github.com/cap-md089/evmplus-v6/wiki/User-Guide:-Administrator) - available to site administrators
+<br/>
+[Click here](https://github.com/cap-md089/evmplus-v6/wiki/Establish-Account) for instructions on establishing an EVMPlus account
 
