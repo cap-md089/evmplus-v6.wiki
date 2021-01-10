@@ -2,5 +2,6 @@
     * [Public](https://github.com/cap-md089/evmplus-v6/wiki/User-Guide:-Public)
     * [Members](https://github.com/cap-md089/evmplus-v6/wiki/User-Guide:-Members)
     * [Managers/POCs](https://github.com/cap-md089/evmplus-v6/wiki/User-Guide:-Managers-POCs)
+    * [Cadet Staff](https://github.com/cap-md089/evmplus-v6/wiki/User-Guide:-Cadet-Staff)
     * [Administrators](https://github.com/cap-md089/evmplus-v6/wiki/User-Guide:-Administrators)
 * [Overview](https://github.com/cap-md089/evmplus-v6/wiki/Software-Design-Overview)
