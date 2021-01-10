@@ -1,0 +1,6 @@
+## The Event Manager User Guide is split in sections based on the role of the person interacting with the site as follows:
+### Public - functions and information publicly available (without requiring authentication)
+### Member - functions and information available to every authenticated member
+### Manager/POC - functions and information available to managers and event points of contact
+### Administrator - functions and information available to site administrators
+
