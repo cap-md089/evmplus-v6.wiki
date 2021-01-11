@@ -6,7 +6,7 @@
     * ![Terms and Conditions](https://drive.google.com/uc?export=download&id=1FhsELtdE7Xm6OeUmRicMvC1x9jEWdZWf)
 4. Read the Privacy Policy by clicking on the words "this page" as circled below.
     * ![Privacy Policy](https://drive.google.com/uc?export=download&id=17q_1_p1PIFeFY_NGSxFP9uMGeQmAHkdV)
-5. Go to the Create Account page to start the process of creating an account by clicking on the words "Create one here" as circled below.
+5. Next, click on the words "Create one here" as circled below go to the Create Account page and start the process of creating an account.
     * ![Create Account](https://drive.google.com/uc?export=download&id=12ZUnD6sxQAirVPYbU5V3tfS-q6GeL_aC)
 6. On the Create Account page, enter your 6-digit CAP ID number in the "CAP ID number" text box.  Enter a valid email address in the "Email Address" text box.  Valid email addresses are those that are present in the eServices data for the ID number entered.  eServices information is imported into EVMPlus every evening, so if your email address was changed in eServices today, you may have to wait until the next day to move forward with the account creation process.
     * ![Create Account](https://drive.google.com/uc?export=download&id=1S4qR1xvkbZ5qMMaPdQiI0f6uXYNjQyvJ)
