@@ -1,4 +1,4 @@
-## Establishing an EVMPlus account
+## Establishing an EvMPlus account
 1. Browse to [https://md.evmplus.org](https://md.evmplus.org)
 1. Click on "Sign In" as shown below
 
@@ -20,10 +20,10 @@
 
 ![Create Account](https://drive.google.com/uc?export=download&id=1S4qR1xvkbZ5qMMaPdQiI0f6uXYNjQyvJ)
 
-1. Within minutes you will receive an email similar to the one depicted below.  If you haven't received the email within 5 minutes, please check the spam folder in your email client.  If the email is still unlocated, please contact EVMPlus Support at [support@evmplus.org](mailto:support@evmplus.org)
+1. Within minutes you will receive an email similar to the one depicted below.  If you haven't received the email within 5 minutes, please check the spam folder in your email client.  If the email is still unlocated, please contact EvMPlus Support at [support@evmplus.org](mailto:support@evmplus.org)
 
 ![Create Account](https://drive.google.com/uc?export=download&id=13U14AdaKh78dHs9IA9D7CPPAz7zD5VMQ)
 
-1. 
+1. Click on the "Confirm account creation" link in the email.  You will be prompted to establish your login credentials.  Passwords must be at least 11 characters in length and conform to the complexity requirements described on the page.
 
 ![Create Account](https://drive.google.com/uc?export=download&id=1VerRcqcYINTbyCQSLFmzoqyXiDwmPvz_)
