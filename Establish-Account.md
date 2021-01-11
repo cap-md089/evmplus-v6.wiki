@@ -10,11 +10,13 @@
     * ![Create Account](https://drive.google.com/uc?export=download&id=12ZUnD6sxQAirVPYbU5V3tfS-q6GeL_aC)
 6. On the Create Account page, enter your 6-digit CAP ID number in the "CAP ID number" text box.  Enter a valid email address in the "Email Address" text box.  Valid email addresses are those that are present in the eServices data for the ID number entered.  eServices information is imported into EVMPlus every evening, so if your email address was changed recently, you may have to wait until the next day to move forward with the account creation process.
     * ![Create Account](https://drive.google.com/uc?export=download&id=1S4qR1xvkbZ5qMMaPdQiI0f6uXYNjQyvJ)
-7. Within minutes you will receive an email similar to the one depicted below.  If you haven't received the email within 5 minutes, please check the spam folder in your email client.  If the email is still unlocated, please contact EvMPlus Support at [support@evmplus.org](mailto:support@evmplus.org)
+7. Within minutes you will receive an email similar to the one depicted below.  If you haven't received the email within 5 minutes, please check the spam folder in your email program.  If the email is still unlocated, please contact EvMPlus Support at [support@evmplus.org](mailto:support@evmplus.org)
     * ![Create Account](https://drive.google.com/uc?export=download&id=13U14AdaKh78dHs9IA9D7CPPAz7zD5VMQ)
 8. Click on the "Confirm account creation" link in the email.  You will be prompted to establish your login credentials.  Passwords must be at least 11 characters in length and conform to the complexity requirements described on the page.
     * ![Create Account](https://drive.google.com/uc?export=download&id=1VerRcqcYINTbyCQSLFmzoqyXiDwmPvz_)
 
 ## Recovering login credentials
-If you don't recall your login credentials, you may recover them by browsing to the main page and clicking the "Sign in" link.  Then on the sign in page click on "Request it here" to retrieve your username, or "Reset your password" to establish a new password.
+If you don't recall your login credentials, you may recover them by browsing to the main page and clicking the "Sign in" link.  
+    * ![Sign In](https://drive.google.com/uc?export=download&id=1NhDPLbfs95cPZNSYtHfbph-7Ug4ojXdj)
+On the sign in page click on "Request it here" to retrieve your username, or "Reset your password" to establish a new password.
     * ![Create Account](https://drive.google.com/uc?export=download&id=1KLvS1hMbs-YJR_rvhnJG9svgZ2m311Ku)
