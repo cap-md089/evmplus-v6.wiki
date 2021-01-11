@@ -20,12 +20,9 @@ Information on the calendar which is publicly available includes event arrangeme
         1. The main presentation is a monthly view.  To view the monthly calendar, follow these steps:
             1. Browse to https://md.evmplus.org
             1. Click on the "Calendar" tab.  Events are color-coded to indicate their status
-
-![Main Page](https://drive.google.com/uc?export=download&id=1NQy7v29KX_FfQWnCZtvQ-nWrQATGChWu)
-
+                * ![Main Page](https://drive.google.com/uc?export=download&id=1NQy7v29KX_FfQWnCZtvQ-nWrQATGChWu)
     2. Google calendar event detail presentation
         1. This view is presented from an embedded Google calendar
         1. To display this event information, browse to an embedded Google calendar and click on an event
-
-![Main Page](https://drive.google.com/uc?export=download&id=155F0N2-Rw40QNE857QeQH8jemuEbYllE)
+            * ![Main Page](https://drive.google.com/uc?export=download&id=155F0N2-Rw40QNE857QeQH8jemuEbYllE)
 
