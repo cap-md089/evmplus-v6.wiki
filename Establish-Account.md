@@ -20,9 +20,10 @@
 
 ![Create Account](https://drive.google.com/uc?export=download&id=1S4qR1xvkbZ5qMMaPdQiI0f6uXYNjQyvJ)
 
-1. Within minutes you will receive an email similar to the one depicted below.  If you haven't received the email within 5 minutes, please check the spam folder in your email client 
+1. Within minutes you will receive an email similar to the one depicted below.  If you haven't received the email within 5 minutes, please check the spam folder in your email client.  If the email is still unlocated, please contact EVMPlus Support at [support@evmplus.org](mailto:support@evmplus.org)
 
 ![Create Account](https://drive.google.com/uc?export=download&id=13U14AdaKh78dHs9IA9D7CPPAz7zD5VMQ)
 
+1. 
 
-
+![Create Account](https://drive.google.com/uc?export=download&id=1VerRcqcYINTbyCQSLFmzoqyXiDwmPvz_)
