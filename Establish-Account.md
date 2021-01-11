@@ -18,5 +18,5 @@
 ## Recovering login credentials
 1. If you don't recall your login credentials, you may recover them by browsing to the main page and clicking the "Sign in" link.  
     * ![Sign In](https://drive.google.com/uc?export=download&id=1NhDPLbfs95cPZNSYtHfbph-7Ug4ojXdj)
-2. On the sign in page click on "Request it here" to retrieve your username, or "Reset your password" to establish a new password.
+2. On the sign in page click on "Request it here" to retrieve your username, or "Reset your password" to establish a new password.  Provide the requested information and an email will be sent to your eServices email address containing your username or a link to reset your password.
     * ![Create Account](https://drive.google.com/uc?export=download&id=1KLvS1hMbs-YJR_rvhnJG9svgZ2m311Ku)
