@@ -16,13 +16,11 @@ Information on the calendar which is publicly available includes event arrangeme
     1. External website Google Calendar presentation
         1. Direct embed into custom web page
 
-![Main Page](https://drive.google.com/uc?export=download&id=
-https://drive.google.com/file/d/1vzmT-5Ilu0DWJFFVZHbqHP4mjfyNA3qo/view?usp=sharing
+![Main Page](https://drive.google.com/uc?export=download&id=1vzmT-5Ilu0DWJFFVZHbqHP4mjfyNA3qo)
 
         1. SiteViz NHQ sponsored website (available to all units for free)
 
-![Main Page](https://drive.google.com/uc?export=download&id=
-https://drive.google.com/file/d/1ukreoFkDCZD6fsFX7FXTRr6-CKxceBaM/view?usp=sharing
+![Main Page](https://drive.google.com/uc?export=download&id=1ukreoFkDCZD6fsFX7FXTRr6-CKxceBaM)
 
 
 1. View public event information
