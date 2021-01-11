@@ -29,6 +29,6 @@
 ![Create Account](https://drive.google.com/uc?export=download&id=1VerRcqcYINTbyCQSLFmzoqyXiDwmPvz_)
 
 ## Recovering login credentials
-If you don't recall your login credentials, you may recover them by browsing to the main page and clicking the "Sign in" link.  Then on the sign in page 
+If you don't recall your login credentials, you may recover them by browsing to the main page and clicking the "Sign in" link.  Then on the sign in page click on "Request it here" to retrieve your username, or "Reset your password" to establish a new password.
 
 ![Create Account](https://drive.google.com/uc?export=download&id=1KLvS1hMbs-YJR_rvhnJG9svgZ2m311Ku)
