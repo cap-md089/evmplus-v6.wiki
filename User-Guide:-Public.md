@@ -11,18 +11,18 @@ Information on the calendar which is publicly available includes event arrangeme
                 * ![Calendar View](https://drive.google.com/uc?export=download&id=1VccdMCGgscTH9SuhGMrrVwEn0fbjN_nl)
     2. External website Google Calendar presentation
         1. Direct embed into custom web page
-            * ![Main Page](https://drive.google.com/uc?export=download&id=1vzmT-5Ilu0DWJFFVZHbqHP4mjfyNA3qo)
+            * ![Calendar Embed](https://drive.google.com/uc?export=download&id=1vzmT-5Ilu0DWJFFVZHbqHP4mjfyNA3qo)
         2. SiteViz NHQ sponsored website (available to all units for free)
-            * ![Main Page](https://drive.google.com/uc?export=download&id=1ukreoFkDCZD6fsFX7FXTRr6-CKxceBaM)
+            * ![SiteViz Embed](https://drive.google.com/uc?export=download&id=1ukreoFkDCZD6fsFX7FXTRr6-CKxceBaM)
 2. View public event information
     1. Event manager website event detail presentation
         1. This view is presented directly from the event manager website and is always available regardless of other configuration options
         1. The main presentation is a monthly view.  To view the monthly calendar, follow these steps:
             1. Browse to https://md.evmplus.org
             1. Click on the "Calendar" tab.  Events are color-coded to indicate their status
-                * ![Main Page](https://drive.google.com/uc?export=download&id=1NQy7v29KX_FfQWnCZtvQ-nWrQATGChWu)
+                * ![EvMPlus Event Detail](https://drive.google.com/uc?export=download&id=1NQy7v29KX_FfQWnCZtvQ-nWrQATGChWu)
     2. Google calendar event detail presentation
         1. This view is presented from an embedded Google calendar
         1. To display this event information, browse to an embedded Google calendar and click on an event
-            * ![Main Page](https://drive.google.com/uc?export=download&id=155F0N2-Rw40QNE857QeQH8jemuEbYllE)
+            * ![Google Calendar Event Detail](https://drive.google.com/uc?export=download&id=155F0N2-Rw40QNE857QeQH8jemuEbYllE)
 
